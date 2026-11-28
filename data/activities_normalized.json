@@ -18016,5 +18016,18 @@
     "start_date_local": "2026-11-27T17:25:23",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 14009.150390625,
+    "elevation_gain": 812.0,
+    "id": "25225202484",
+    "moving_time": 7386.9110107421875,
+    "name": "Col\u00f3n Trail Running",
+    "raw_activity_type": "trail_running",
+    "raw_type": "trail_running",
+    "start_date_local": "2026-11-28T07:44:27",
+    "type": "TrailRun",
+    "year": 2026
   }
 ]
