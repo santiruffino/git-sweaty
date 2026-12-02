@@ -18042,5 +18042,18 @@
     "start_date_local": "2026-11-30T19:38:28",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 10431.669921875,
+    "elevation_gain": 343.0,
+    "id": "25262710159",
+    "moving_time": 3446.7160034179688,
+    "name": "EC + 3x12' \u26f0\ufe0f + VC",
+    "raw_activity_type": "trail_running",
+    "raw_type": "trail_running",
+    "start_date_local": "2026-12-01T18:58:38",
+    "type": "TrailRun",
+    "year": 2026
   }
 ]
