@@ -18055,5 +18055,18 @@
     "start_date_local": "2026-12-01T18:58:38",
     "type": "TrailRun",
     "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25272758152",
+    "moving_time": 2400.280029296875,
+    "name": "Strength",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-02T17:41:57",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
