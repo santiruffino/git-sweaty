@@ -18068,5 +18068,31 @@
     "start_date_local": "2026-12-02T17:41:57",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 2162.27001953125,
+    "elevation_gain": 3.0,
+    "id": "25284090754",
+    "moving_time": 661.7659912109375,
+    "name": "Cordoba - CR 7' | 2' (x4)",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-03T19:34:21",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 7907.6201171875,
+    "elevation_gain": 143.0,
+    "id": "25284655515",
+    "moving_time": 2071.364990234375,
+    "name": "Cordoba Trail Running",
+    "raw_activity_type": "trail_running",
+    "raw_type": "trail_running",
+    "start_date_local": "2026-12-03T19:53:01",
+    "type": "TrailRun",
+    "year": 2026
   }
 ]

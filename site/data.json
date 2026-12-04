@@ -12509,6 +12509,24 @@
       "type": "WeightTraining",
       "url": "https://connect.garmin.com/modern/activity/25272758152",
       "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 19,
+      "name": "Cordoba - CR 7' | 2' (x4)",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25284090754",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 19,
+      "name": "Cordoba Trail Running",
+      "subtype": "trail_running",
+      "type": "TrailRun",
+      "url": "https://connect.garmin.com/modern/activity/25284655515",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -22863,6 +22881,15 @@
           "distance": 11709.2197265625,
           "elevation_gain": 101.0,
           "moving_time": 3601.5879669189453
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            "25284090754"
+          ],
+          "count": 1,
+          "distance": 2162.27001953125,
+          "elevation_gain": 3.0,
+          "moving_time": 661.7659912109375
         }
       },
       "TrailRun": {
@@ -23189,6 +23216,15 @@
           "distance": 10431.669921875,
           "elevation_gain": 343.0,
           "moving_time": 3446.7160034179688
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            "25284655515"
+          ],
+          "count": 1,
+          "distance": 7907.6201171875,
+          "elevation_gain": 143.0,
+          "moving_time": 2071.364990234375
         }
       },
       "VirtualRun": {
@@ -23794,7 +23830,7 @@
     }
   },
   "garmin_profile_url": "https://connect.garmin.com/modern/profile/4bfe6725-e0d4-4151-8234-3b702a7263cf",
-  "generated_at": "2026-12-03T17:00:07.199876+00:00",
+  "generated_at": "2026-12-04T22:18:29.393672+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://connect.garmin.com/modern/profile/4bfe6725-e0d4-4151-8234-3b702a7263cf",
   "repo": "santiruffino/git-sweaty",
