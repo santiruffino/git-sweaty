@@ -18094,5 +18094,31 @@
     "start_date_local": "2026-12-03T19:53:01",
     "type": "TrailRun",
     "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 13729.2099609375,
+    "elevation_gain": 606.0,
+    "id": "25315680002",
+    "moving_time": 6521.700988769531,
+    "name": "Punilla Trail Running",
+    "raw_activity_type": "trail_running",
+    "raw_type": "trail_running",
+    "start_date_local": "2026-12-05T07:43:44",
+    "type": "TrailRun",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 11689.3203125,
+    "elevation_gain": 88.0,
+    "id": "25325832036",
+    "moving_time": 3639.449005126953,
+    "name": "Cordoba Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-07T19:39:23",
+    "type": "Run",
+    "year": 2026
   }
 ]
