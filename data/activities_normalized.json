@@ -18120,5 +18120,18 @@
     "start_date_local": "2026-12-07T19:39:23",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 10875.41015625,
+    "elevation_gain": 50.0,
+    "id": "25357501108",
+    "moving_time": 3013.692013680935,
+    "name": "Cordoba Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-10T18:51:46",
+    "type": "Run",
+    "year": 2026
   }
 ]
