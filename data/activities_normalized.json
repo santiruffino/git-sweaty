@@ -18133,5 +18133,18 @@
     "start_date_local": "2026-12-10T18:51:46",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 20165.439453125,
+    "elevation_gain": 849.0,
+    "id": "25385729108",
+    "moving_time": 8289.245025634766,
+    "name": "Coronel Pringles Trail Running",
+    "raw_activity_type": "trail_running",
+    "raw_type": "trail_running",
+    "start_date_local": "2026-12-13T09:00:08",
+    "type": "TrailRun",
+    "year": 2026
   }
 ]

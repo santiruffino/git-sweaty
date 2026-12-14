@@ -12554,6 +12554,15 @@
       "type": "Run",
       "url": "https://connect.garmin.com/modern/activity/25357501108",
       "year": 2026
+    },
+    {
+      "date": "2026-12-13",
+      "hour": 9,
+      "name": "Coronel Pringles Trail Running",
+      "subtype": "trail_running",
+      "type": "TrailRun",
+      "url": "https://connect.garmin.com/modern/activity/25385729108",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -23279,6 +23288,15 @@
           "distance": 13729.2099609375,
           "elevation_gain": 606.0,
           "moving_time": 6521.700988769531
+        },
+        "2026-12-13": {
+          "activity_ids": [
+            "25385729108"
+          ],
+          "count": 1,
+          "distance": 20165.439453125,
+          "elevation_gain": 849.0,
+          "moving_time": 8289.245025634766
         }
       },
       "VirtualRun": {
@@ -23884,7 +23902,7 @@
     }
   },
   "garmin_profile_url": "https://connect.garmin.com/modern/profile/4bfe6725-e0d4-4151-8234-3b702a7263cf",
-  "generated_at": "2026-12-13T05:48:09.756079+00:00",
+  "generated_at": "2026-12-14T05:25:32.869511+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://connect.garmin.com/modern/profile/4bfe6725-e0d4-4151-8234-3b702a7263cf",
   "repo": "santiruffino/git-sweaty",
