@@ -12581,6 +12581,15 @@
       "type": "Run",
       "url": "https://connect.garmin.com/modern/activity/25429310586",
       "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 14,
+      "name": "Cordoba Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25446109764",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -22980,6 +22989,15 @@
           "distance": 10382.16015625,
           "elevation_gain": 128.0,
           "moving_time": 3597.614013671875
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "25446109764"
+          ],
+          "count": 1,
+          "distance": 3804.429931640625,
+          "elevation_gain": 23.0,
+          "moving_time": 1150.052001953125
         }
       },
       "TrailRun": {
@@ -23938,7 +23956,7 @@
     }
   },
   "garmin_profile_url": "https://connect.garmin.com/modern/profile/4bfe6725-e0d4-4151-8234-3b702a7263cf",
-  "generated_at": "2026-12-18T19:27:54.318947+00:00",
+  "generated_at": "2026-12-19T18:59:46.491015+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://connect.garmin.com/modern/profile/4bfe6725-e0d4-4151-8234-3b702a7263cf",
   "repo": "santiruffino/git-sweaty",
