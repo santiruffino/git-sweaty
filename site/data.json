@@ -12608,6 +12608,24 @@
       "type": "Run",
       "url": "https://connect.garmin.com/modern/activity/25513153552",
       "year": 2026
+    },
+    {
+      "date": "2026-12-28",
+      "hour": 16,
+      "name": "Run Lun - Iso y core",
+      "subtype": "strength_training",
+      "type": "WeightTraining",
+      "url": "https://connect.garmin.com/modern/activity/25536649594",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-28",
+      "hour": 18,
+      "name": "Cordoba Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25538159869",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -23034,6 +23052,15 @@
           "distance": 7299.830078125,
           "elevation_gain": 67.0,
           "moving_time": 2216.8290100097656
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            "25538159869"
+          ],
+          "count": 1,
+          "distance": 9475.6904296875,
+          "elevation_gain": 84.0,
+          "moving_time": 2991.522003173828
         }
       },
       "TrailRun": {
@@ -23958,6 +23985,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2400.280029296875
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            "25536649594"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1210.907958984375
         }
       },
       "multi_sport": {
@@ -23992,7 +24028,7 @@
     }
   },
   "garmin_profile_url": "https://connect.garmin.com/modern/profile/4bfe6725-e0d4-4151-8234-3b702a7263cf",
-  "generated_at": "2026-12-27T19:25:10.623966+00:00",
+  "generated_at": "2026-12-29T00:02:54.503160+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://connect.garmin.com/modern/profile/4bfe6725-e0d4-4151-8234-3b702a7263cf",
   "repo": "santiruffino/git-sweaty",

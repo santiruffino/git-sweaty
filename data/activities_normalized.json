@@ -18211,5 +18211,31 @@
     "start_date_local": "2026-12-26T12:21:50",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25536649594",
+    "moving_time": 1210.907958984375,
+    "name": "Run Lun - Iso y core",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-28T16:15:06",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 9475.6904296875,
+    "elevation_gain": 84.0,
+    "id": "25538159869",
+    "moving_time": 2991.522003173828,
+    "name": "Cordoba Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-28T18:47:50",
+    "type": "Run",
+    "year": 2026
   }
 ]
