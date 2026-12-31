@@ -18250,5 +18250,18 @@
     "start_date_local": "2026-12-29T19:51:09",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25570511956",
+    "moving_time": 4599.1201171875,
+    "name": "Strength",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-31T14:36:50",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
